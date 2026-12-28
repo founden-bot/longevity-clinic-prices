@@ -233,6 +233,13 @@
      "answer": "Paid month by month, NAD+ injections cost least at altRx, injection: from $89 a month, about $1,068 over a year."
     },
     {
+     "for": "for the first month",
+     "clinic": "Embody",
+     "price": "$49",
+     "covers": "first month",
+     "answer": "The lowest first month of NAD+ injections is $49 at Embody, injection or nasal spray, then $99 a month. It does not treat patients in Louisiana."
+    },
+    {
      "for": "without a needle",
      "clinic": "Science & Co",
      "price": "From $828",
@@ -981,7 +988,7 @@
      "month_usd_on_lowest_plan": 150,
      "month_usd_on_shortest_plan": 249,
      "starting_price": false,
-     "billing": "$150 a month",
+     "billing": "$150 a month on the 12-month plan, paid up front",
      "shortest_plan_billing": "$249 a month, month to month",
      "one_time_fees": [],
      "blood_tests": "not stated",
@@ -1404,11 +1411,11 @@
      "answer": "Metformin costs least over a year at Strut Health, extended-release tablets, 90 a fill: $236 for the first year ($59 every 3 months). It does not treat patients in Arkansas."
     },
     {
-     "for": "without a long plan and in all 50 states",
+     "for": "without a long plan, for the first month and in all 50 states",
      "clinic": "Goprolean",
      "price": "$300",
      "covers": "first year",
-     "answer": "Paid month by month, metformin costs least at Goprolean, daily pill: $25 a month, about $300 over a year. It treats patients in every US state."
+     "answer": "Paid month by month, metformin costs least at Goprolean, daily pill: $25 a month, about $300 over a year. No clinic asks less for a first month. It treats patients in every US state."
     },
     {
      "for": "with blood tests included",
@@ -1667,6 +1674,13 @@
      "price": "$688",
      "covers": "first year",
      "answer": "Paid month by month, glutathione injections cost least at Goprolean, injection: $57.32 a month, about $688 over a year. It treats patients in every US state."
+    },
+    {
+     "for": "for the first month",
+     "clinic": "Embody",
+     "price": "$49",
+     "covers": "first month",
+     "answer": "The lowest first month of glutathione injections is $49 at Embody, injection, then $99 a month. It does not treat patients in Louisiana."
     },
     {
      "for": "without a needle",
@@ -2256,6 +2270,13 @@
      "price": "$948",
      "covers": "first year",
      "answer": "Paid month by month, sermorelin injections cost least at LeanMeds, injection, 30-day supply: $79 a month, about $948 over a year."
+    },
+    {
+     "for": "for the first month",
+     "clinic": "Embody",
+     "price": "$49",
+     "covers": "first month",
+     "answer": "The lowest first month of sermorelin injections is $49 at Embody, injection, then $99 a month. It does not treat patients in Louisiana."
     },
     {
      "for": "without a needle",
@@ -3320,13 +3341,13 @@
   {
    "id": "enclomiphene",
    "medicine": "Enclomiphene",
-   "clinics_compared": 16,
+   "clinics_compared": 17,
    "month_usd_low": 66.33,
    "month_usd_high": 206,
    "read_from": "2026-12-23",
    "read_to": "2026-12-27",
    "guide_url": "https://longevityfrontier.co/treatments/enclomiphene-cost",
-   "summary": "Enclomiphene costs about $129 a month at a typical US online clinic: the middle price of the 16 compared here, on the shortest plan each one sells. 6 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are included at 5 clinics and an extra cost at 6 clinics. The other price pages do not say, so ask before you pay.",
+   "summary": "Enclomiphene costs about $129 a month at a typical US online clinic: the middle price of the 17 compared here, on the shortest plan each one sells. 7 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are included at 5 clinics and an extra cost at 6 clinics. The other price pages do not say, so ask before you pay.",
    "cheapest": [
     {
      "for": "over a year, with blood tests included and in all 50 states",
@@ -3336,11 +3357,11 @@
      "answer": "Enclomiphene costs least over a year at Goprolean, daily capsule: $796 for the first year ($199 every 3 months). The blood tests are included. It treats patients in every US state."
     },
     {
-     "for": "without a long plan",
+     "for": "without a long plan and for the first month",
      "clinic": "Strut Health",
      "price": "From $948",
      "covers": "first year",
-     "answer": "Paid month by month, enclomiphene costs least at Strut Health, capsules: from $79 a month, about $948 over a year. It does not treat patients in Arkansas."
+     "answer": "Paid month by month, enclomiphene costs least at Strut Health, capsules: from $79 a month, about $948 over a year. No clinic asks less for a first month. It does not treat patients in Arkansas."
     }
    ],
    "clinics": [
@@ -3478,6 +3499,23 @@
      "source_url": "https://longevityfrontier.co/treatments/enclomiphene-cost#price-enclomiphene-zealthy",
      "price_words": "Monthly Plan Billed monthly $190/month",
      "read_on": "2026-12-26"
+    },
+    {
+     "clinic": "Maximus",
+     "form": "Daily pill",
+     "first_year_usd": 1199.88,
+     "month_usd_on_lowest_plan": 99.99,
+     "month_usd_on_shortest_plan": 179.99,
+     "starting_price": false,
+     "billing": "$99.99 a month on the 9-month plan",
+     "shortest_plan_billing": "$179.99 a month, month to month",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": "not stated",
+     "review_url": "https://longevityfrontier.co/labs/maximus-review",
+     "source_url": "https://longevityfrontier.co/treatments/enclomiphene-cost#price-enclomiphene-maximus",
+     "price_words": "1-Month Plan Billed monthly $179.99 /mo",
+     "read_on": "2026-12-27"
     },
     {
      "clinic": "BiltRx",
@@ -3720,7 +3758,7 @@
    "month_usd_low": 99.5,
    "month_usd_high": 234.99,
    "read_from": "2026-12-26",
-   "read_to": "2026-12-27",
+   "read_to": "2026-12-28",
    "guide_url": "https://longevityfrontier.co/treatments/bpc-157-cost",
    "summary": "BPC-157 costs about $159 for the first month at a typical US online clinic: the middle price of the 21 compared here. The prescription is part of every price. None of the price pages say whether blood tests are included, so ask before you pay.",
    "cheapest": [
@@ -4024,11 +4062,15 @@
      "shortest_plan_billing": "$179 a month",
      "one_time_fees": [],
      "blood_tests": "not stated",
-     "states": "not stated",
+     "states": {
+      "not_in": [
+       "AR"
+      ]
+     },
      "review_url": "https://longevityfrontier.co/labs/strut-health-review",
      "source_url": "https://longevityfrontier.co/treatments/bpc-157-cost#price-bpc-157-strut",
      "price_words": "$179 /month if prescribed",
-     "read_on": "2026-12-26"
+     "read_on": "2026-12-28"
     },
     {
      "clinic": "Eternum",
@@ -4157,11 +4199,11 @@
      "answer": "Methylene blue costs least over a year at AgelessRx, capsules: $486 for the first year ($99 the first 3 months, then $129 every 3 months)."
     },
     {
-     "for": "without a long plan",
+     "for": "without a long plan and for the first month",
      "clinic": "EverPrime",
      "price": "$828",
      "covers": "first year",
-     "answer": "Paid month by month, methylene blue costs least at EverPrime, daily capsule: $69 a month, about $828 over a year. It does not treat patients in Alabama, Arkansas, Georgia, Hawaii, Louisiana, Mississippi, Missouri, South Carolina, Tennessee or West Virginia."
+     "answer": "Paid month by month, methylene blue costs least at EverPrime, daily capsule: $69 a month, about $828 over a year. No clinic asks less for a first month. It does not treat patients in Alabama, Arkansas, Georgia, Hawaii, Louisiana, Mississippi, Missouri, South Carolina, Tennessee or West Virginia."
     },
     {
      "for": "in all 50 states",
@@ -4352,11 +4394,11 @@
    "summary": "Low-dose naltrexone (LDN) costs about $70 a month at a typical US online clinic: the middle price of the 13 compared here, on the shortest plan each one sells. 7 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are included at 1 clinic and an extra cost at 2 clinics. The other price pages do not say, so ask before you pay.",
    "cheapest": [
     {
-     "for": "over a year and without a long plan",
+     "for": "over a year, without a long plan and for the first month",
      "clinic": "AgelessRx",
      "price": "$360",
      "covers": "first year",
-     "answer": "Low-dose naltrexone (LDN) costs least over a year at AgelessRx, capsules, 0.5 mg up to 4.5 mg: $360 for the first year ($30 a month on the 6-month plan). Paid month by month it is $45 a month, also the lowest."
+     "answer": "Low-dose naltrexone (LDN) costs least over a year at AgelessRx, capsules, 0.5 mg up to 4.5 mg: $360 for the first year ($30 a month on the 6-month plan). Paid month by month it is $45 a month, also the lowest. No clinic asks less for a first month."
     },
     {
      "for": "with blood tests included",
@@ -4627,13 +4669,13 @@
   {
    "id": "testosterone",
    "medicine": "Testosterone",
-   "clinics_compared": 26,
+   "clinics_compared": 27,
    "month_usd_low": 59,
    "month_usd_high": 215.58,
    "read_from": "2026-12-16",
    "read_to": "2026-12-27",
    "guide_url": "https://longevityfrontier.co/treatments/online-trt-cost",
-   "summary": "Testosterone therapy (TRT) costs about $139 a month at a typical US online clinic: the middle price of the 26 compared here, on the shortest plan each one sells. 13 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are included at 12 clinics and an extra cost at 10 clinics. The other price pages do not say, so ask before you pay.",
+   "summary": "Testosterone therapy (TRT) costs about $134 a month at a typical US online clinic: the middle price of the 27 compared here, on the shortest plan each one sells. 13 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are included at 12 clinics and an extra cost at 10 clinics. The other price pages do not say, so ask before you pay.",
    "cheapest": [
     {
      "for": "over a year",
@@ -4750,6 +4792,23 @@
      "source_url": "https://longevityfrontier.co/treatments/online-trt-cost#price-testosterone-matrix",
      "price_words": "$120/mo (Monthly)",
      "read_on": "2026-12-26"
+    },
+    {
+     "clinic": "Maximus",
+     "form": "Compounded injection",
+     "first_year_usd": 1199.88,
+     "month_usd_on_lowest_plan": 99.99,
+     "month_usd_on_shortest_plan": 99.99,
+     "starting_price": false,
+     "billing": "$99.99 a month on the 10-month plan",
+     "shortest_plan_billing": "$99.99 a month on the 10-month plan",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": "not stated",
+     "review_url": "https://longevityfrontier.co/labs/maximus-review",
+     "source_url": "https://longevityfrontier.co/treatments/online-trt-cost#price-testosterone-maximus",
+     "price_words": "$99.99 /mo on the 10‑month plan",
+     "read_on": "2026-12-27"
     },
     {
      "clinic": "AlphaMD",
@@ -5342,7 +5401,7 @@
      "clinic": "Direct Meds",
      "price": "$588",
      "covers": "first year",
-     "answer": "Semaglutide costs least over a year at Direct Meds, compounded injection: $588 for the first year ($49 a month on the 12-month plan). It does not treat patients in Louisiana or Mississippi."
+     "answer": "Semaglutide costs least over a year at Direct Meds, compounded injection: $588 for the first year ($49 a month on the 12-month plan, paid up front). It does not treat patients in Louisiana or Mississippi."
     },
     {
      "for": "without a long plan",
@@ -5356,7 +5415,7 @@
      "clinic": "Effecty",
      "price": "$70",
      "covers": "first month",
-     "answer": "The lowest first month of semaglutide is $70 at Effecty with code EFF485, then $170 a month."
+     "answer": "The lowest first month of semaglutide is $70 at Effecty with code EFF485, compounded injection, then $170 a month."
     },
     {
      "for": "with blood tests included",
@@ -5388,7 +5447,7 @@
      "month_usd_on_lowest_plan": 49,
      "month_usd_on_shortest_plan": 79,
      "starting_price": false,
-     "billing": "$49 a month on the 12-month plan",
+     "billing": "$49 a month on the 12-month plan, paid up front",
      "shortest_plan_billing": "$79 a month, month to month",
      "one_time_fees": [],
      "blood_tests": "not stated",
@@ -5516,8 +5575,8 @@
      "month_usd_on_lowest_plan": 69,
      "month_usd_on_shortest_plan": 69,
      "starting_price": true,
-     "billing": "From $69 a month on the 12-month plan",
-     "shortest_plan_billing": "From $69 a month on the 12-month plan",
+     "billing": "From $69 a month on the 12-month plan, paid up front",
+     "shortest_plan_billing": "From $69 a month on the 12-month plan, paid up front",
      "one_time_fees": [],
      "blood_tests": "not stated",
      "states": "all 50 states",
@@ -6280,7 +6339,7 @@
      "month_usd_on_lowest_plan": 174.5,
      "month_usd_on_shortest_plan": 249,
      "starting_price": false,
-     "billing": "$2,094 up front",
+     "billing": "$2,094 up front for 12 months",
      "shortest_plan_billing": "$249 a month, month to month",
      "one_time_fees": [],
      "blood_tests": "not stated",
@@ -6297,8 +6356,8 @@
      "month_usd_on_lowest_plan": 179,
      "month_usd_on_shortest_plan": 179,
      "starting_price": true,
-     "billing": "From $179 a month on the 3-month plan",
-     "shortest_plan_billing": "From $179 a month on the 3-month plan",
+     "billing": "From $179 a month on the 3-month plan, paid up front",
+     "shortest_plan_billing": "From $179 a month on the 3-month plan, paid up front",
      "one_time_fees": [],
      "blood_tests": "not stated",
      "states": "all 50 states",
@@ -6314,8 +6373,8 @@
      "month_usd_on_lowest_plan": 183.08,
      "month_usd_on_shortest_plan": 183.08,
      "starting_price": false,
-     "billing": "$169 every 4 weeks",
-     "shortest_plan_billing": "$169 every 4 weeks",
+     "billing": "$169 every 4 weeks on the 12-month plan, paid up front",
+     "shortest_plan_billing": "$169 every 4 weeks on the 12-month plan, paid up front",
      "one_time_fees": [],
      "blood_tests": "not stated",
      "states": "not stated",
@@ -6511,6 +6570,13 @@
      "answer": "Tirzepatide costs least over a year at Collective, compounded injection: $1,027 for the first year ($69 a month plus a $199 yearly membership). The medicine is billed month by month. It does not treat patients in Alabama, Louisiana, Mississippi or Washington state."
     },
     {
+     "for": "for the first month",
+     "clinic": "Biotech Lifestyle",
+     "price": "$99",
+     "covers": "first month",
+     "answer": "The lowest first month of tirzepatide is $99 plus shipping at Biotech Lifestyle, compounded injection, with vitamin B12, shipping extra, then $128 a month. It does not treat patients in Alabama or Mississippi."
+    },
+    {
      "for": "with blood tests included",
      "clinic": "PlexusDx",
      "price": "From $1,548",
@@ -6621,7 +6687,7 @@
      "month_usd_on_lowest_plan": 99,
      "month_usd_on_shortest_plan": 129,
      "starting_price": false,
-     "billing": "$99 a month on the 12-month plan",
+     "billing": "$99 a month on the 12-month plan, paid up front",
      "shortest_plan_billing": "$129 a month, month to month",
      "one_time_fees": [],
      "blood_tests": "not stated",
@@ -6681,8 +6747,8 @@
      "month_usd_on_lowest_plan": 99,
      "month_usd_on_shortest_plan": 99,
      "starting_price": true,
-     "billing": "From $99 a month on the 12-month plan",
-     "shortest_plan_billing": "From $99 a month on the 12-month plan",
+     "billing": "From $99 a month on the 12-month plan, paid up front",
+     "shortest_plan_billing": "From $99 a month on the 12-month plan, paid up front",
      "one_time_fees": [],
      "blood_tests": "not stated",
      "states": "all 50 states",
@@ -7408,8 +7474,8 @@
      "month_usd_on_lowest_plan": 237.25,
      "month_usd_on_shortest_plan": 237.25,
      "starting_price": false,
-     "billing": "$219 every 4 weeks",
-     "shortest_plan_billing": "$219 every 4 weeks",
+     "billing": "$219 every 4 weeks on the 12-month plan, paid up front",
+     "shortest_plan_billing": "$219 every 4 weeks on the 12-month plan, paid up front",
      "one_time_fees": [],
      "blood_tests": "not stated",
      "states": "not stated",
@@ -7425,7 +7491,7 @@
      "month_usd_on_lowest_plan": 242.08,
      "month_usd_on_shortest_plan": 329,
      "starting_price": false,
-     "billing": "$2,905 up front",
+     "billing": "$2,905 up front for 12 months",
      "shortest_plan_billing": "$329 a month, month to month",
      "one_time_fees": [],
      "blood_tests": "not stated",
@@ -7540,8 +7606,8 @@
      "month_usd_on_lowest_plan": 269,
      "month_usd_on_shortest_plan": 269,
      "starting_price": true,
-     "billing": "From $269 a month on the 3-month plan",
-     "shortest_plan_billing": "From $269 a month on the 3-month plan",
+     "billing": "From $269 a month on the 3-month plan, paid up front",
+     "shortest_plan_billing": "From $269 a month on the 3-month plan, paid up front",
      "one_time_fees": [],
      "blood_tests": "not stated",
      "states": "all 50 states",
@@ -7656,11 +7722,11 @@
    "summary": "Microdose tirzepatide costs about $161 a month at a typical US online clinic: the middle price of the 20 compared here, on the shortest plan each one sells. 10 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are included at 1 clinic. The other price pages do not say, so ask before you pay.",
    "cheapest": [
     {
-     "for": "over a year, with blood tests included and in all 50 states",
+     "for": "over a year, for the first month, with blood tests included and in all 50 states",
      "clinic": "PlexusDx",
      "price": "$828",
      "covers": "first year",
-     "answer": "Microdose tirzepatide costs least over a year at PlexusDx, weekly injection, compounded microdose: $828 for the first year ($69 a month on the 12-month prepaid plan). The blood tests are included. It treats patients in every US state."
+     "answer": "Microdose tirzepatide costs least over a year at PlexusDx, weekly injection, compounded microdose: $828 for the first year ($69 a month on the 12-month prepaid plan). A first month alone is $99, also the lowest. The blood tests are included. It treats patients in every US state."
     },
     {
      "for": "without a long plan",
@@ -8004,8 +8070,8 @@
      "month_usd_on_lowest_plan": 237.25,
      "month_usd_on_shortest_plan": 237.25,
      "starting_price": false,
-     "billing": "$219 every 4 weeks",
-     "shortest_plan_billing": "$219 every 4 weeks",
+     "billing": "$219 every 4 weeks on the 12-month plan, paid up front",
+     "shortest_plan_billing": "$219 every 4 weeks on the 12-month plan, paid up front",
      "one_time_fees": [],
      "blood_tests": "not stated",
      "states": "not stated",
@@ -8336,8 +8402,8 @@
      "month_usd_on_lowest_plan": 183.08,
      "month_usd_on_shortest_plan": 183.08,
      "starting_price": false,
-     "billing": "$169 every 4 weeks",
-     "shortest_plan_billing": "$169 every 4 weeks",
+     "billing": "$169 every 4 weeks on the 12-month plan, paid up front",
+     "shortest_plan_billing": "$169 every 4 weeks on the 12-month plan, paid up front",
      "one_time_fees": [],
      "blood_tests": "not stated",
      "states": "not stated",
