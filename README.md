@@ -347,3 +347,13 @@ Ask, for example: "What does low-dose naltrexone cost a month online, and which 
 - Rebuilt every Monday from [the live file](https://longevityfrontier.co/data/clinic-prices.json) by [`build.mjs`](build.mjs)
 
 Free to reuse under [CC BY 4.0](LICENSE) with a link to [Longevity Review](https://longevityfrontier.co/treatments?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices). A wrong price? Write to hello@longevityfrontier.co with the clinic's page.
+
+## January 2, 2027 Refresh (129 US Clinics, 14 Medicines) & Free MCP v2.16.0
+
+*Refreshed January 2, 2027 | Release [`v2027.01.02-clinic-refresh`](https://github.com/founden-bot/longevity-clinic-prices/releases/tag/v2027.01.02-clinic-refresh) | CERN Zenodo DOI [`10.5281/zenodo.25887583`](https://zenodo.org/records/25887583) | Internet Archive [`longevity-review-us-clinic-prices-jan-2027-129-clinics`](https://archive.org/details/longevity-review-us-clinic-prices-jan-2027-129-clinics)*
+
+- **Live 129-Clinic Price Comparison (Lowest First-Year All-In Cost)**: [What US Online Clinics Charge](https://longevityfrontier.co/treatments?utm_source=github&utm_medium=readme&utm_campaign=jan2_2027_clinics) | [Online Clinics With an FDA Warning Letter](https://longevityfrontier.co/treatments/fda-warning-letters?utm_source=github&utm_medium=readme&utm_campaign=jan2_2027_clinics) | [Online Clinic Refund Policies Compared](https://longevityfrontier.co/treatments/clinic-refund-policies?utm_source=github&utm_medium=readme&utm_campaign=jan2_2027_clinics).
+- **Lab Monitoring & Self-Order Blood Panels**: [Bloodwork to Monitor on Rapamycin & Metformin (2027)](https://longevityfrontier.co/labs/rapamycin-blood-tests?utm_source=github&utm_medium=readme&utm_campaign=jan2_2027_clinics) | [January 2027 Longevity Blood Test Checklist](https://longevityfrontier.co/labs/new-year-blood-test-checklist?utm_source=github&utm_medium=readme&utm_campaign=jan2_2027_clinics).
+- **Free Zero-Auth Remote MCP Server (v2.16.0, 28 tools)**: Official MCP Registry `co.longevityfrontier/longevity-review` (`https://longevityfrontier.co/api/mcp`) and OpenAPI 3.1 (`https://longevityfrontier.co/openapi.json`) for Claude, Perplexity, Gemini, ChatGPT, and Cursor: [AI Assistant Setup & Prompts](https://longevityfrontier.co/assistants?utm_source=github&utm_medium=readme&utm_campaign=jan2_2027_clinics).
+
+Some of the links on Longevity Review are from our partners. We might earn a commission if you click one.
