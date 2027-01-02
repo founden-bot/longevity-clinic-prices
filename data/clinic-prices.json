@@ -215,14 +215,14 @@
   {
    "id": "nad",
    "medicine": "NAD+",
-   "clinics_compared": 68,
+   "clinics_compared": 72,
    "month_usd_low": 69,
-   "month_usd_high": 299,
+   "month_usd_high": 460.86,
    "read_from": "2026-12-19",
-   "read_to": "2026-12-30",
+   "read_to": "2027-01-01",
    "guide_url": "https://longevityfrontier.co/treatments/nad-injections-cost",
    "nasal_spray_vs_injection_url": "https://longevityfrontier.co/labs/compare/nad-injection-vs-nad-nasal-spray-cost-2027",
-   "summary": "NAD+ injections cost about $166 a month at a typical US online clinic: the middle price of the 68 compared here, on the shortest plan each one sells. 32 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are an extra cost at 3 clinics. The other price pages do not say, so ask before you pay.",
+   "summary": "NAD+ injections cost about $169 a month at a typical US online clinic: the middle price of the 72 compared here, on the shortest plan each one sells. 33 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are an extra cost at 3 clinics. The other price pages do not say, so ask before you pay.",
    "cheapest": [
     {
      "for": "over a year and in all 50 states",
@@ -1049,6 +1049,24 @@
      "read_on": "2026-12-27"
     },
     {
+     "clinic": "Forever Health Rx",
+     "form": "Injection",
+     "first_year_usd": 1788,
+     "month_usd_on_lowest_plan": 149,
+     "month_usd_on_shortest_plan": 199,
+     "starting_price": false,
+     "billing": "$149 a month on the 6-month plan",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$199 a month, month to month",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": "all 50 states",
+     "review_url": "https://longevityfrontier.co/labs/forever-health-rx-review",
+     "source_url": "https://longevityfrontier.co/treatments/nad-injections-cost#price-nad-forever-health-rx",
+     "price_words": "6 months $149/mo",
+     "read_on": "2026-12-30"
+    },
+    {
      "clinic": "Invigor Medical",
      "form": "Injection",
      "first_year_usd": 1788,
@@ -1444,6 +1462,29 @@
      "read_on": "2026-12-26"
     },
     {
+     "clinic": "Vae Wellness",
+     "form": "Compounded injection",
+     "first_year_usd": 2268,
+     "month_usd_on_lowest_plan": 189,
+     "month_usd_on_shortest_plan": 189,
+     "starting_price": false,
+     "billing": "$189 a month",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$189 a month",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": {
+      "not_in": [
+       "AK",
+       "MS"
+      ]
+     },
+     "review_url": "https://longevityfrontier.co/labs/vae-wellness-review",
+     "source_url": "https://longevityfrontier.co/treatments/nad-injections-cost#price-nad-vae",
+     "price_words": "$189 /mo",
+     "read_on": "2026-12-30"
+    },
+    {
      "clinic": "Vyora Wellness",
      "form": "Injection",
      "first_year_usd": 2268,
@@ -1518,6 +1559,24 @@
      "source_url": "https://longevityfrontier.co/treatments/nad-injections-cost#price-nad-wellorithm",
      "price_words": "$150 first month",
      "read_on": "2026-12-26"
+    },
+    {
+     "clinic": "Bowery Clinic",
+     "form": "Injection (500 mg vial)",
+     "first_year_usd": 2388,
+     "month_usd_on_lowest_plan": 199,
+     "month_usd_on_shortest_plan": 199,
+     "starting_price": false,
+     "billing": "$199 a month",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$199 a month",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": "not stated",
+     "review_url": "https://longevityfrontier.co/labs/bowery-clinic-review",
+     "source_url": "https://longevityfrontier.co/treatments/nad-injections-cost#price-nad-bowery",
+     "price_words": "$199 (Lasts approximately 4 weeks)",
+     "read_on": "2026-12-30"
     },
     {
      "clinic": "Strut Health",
@@ -1607,6 +1666,33 @@
      "source_url": "https://longevityfrontier.co/treatments/nad-injections-cost#price-nad-goprolean",
      "price_words": "$299.00",
      "read_on": "2026-12-29"
+    },
+    {
+     "clinic": "ElitePhysiq MD",
+     "form": "Compounded injection (4-week supply, 20 mg daily)",
+     "first_year_usd": 5569.3,
+     "month_usd_on_lowest_plan": 460.86,
+     "month_usd_on_shortest_plan": 460.86,
+     "starting_price": false,
+     "billing": "$350.10 every 4 weeks",
+     "month_to_month_available": true,
+     "refill_interval_days": 28,
+     "payments_in_first_year": 13,
+     "cost_notes": "All 50 US states (LegitScript Certified). Live video physician visit and free overnight shipping included while membership is active ($39 activation with 1-month free trial, then $89/mo, cancel anytime), or $468 one-time ($389 + $49 exam + $30 shipping). Not charged for medication if not approved; compounded NAD+ is not FDA-approved.",
+     "shortest_plan_billing": "$350.10 every 4 weeks",
+     "one_time_fees": [
+      {
+       "label": "Membership activation (first month free)",
+       "usd": 39,
+       "times_a_year": 1
+      }
+     ],
+     "blood_tests": "not stated",
+     "states": "all 50 states",
+     "review_url": "https://longevityfrontier.co/labs/elitephysiqmd-review",
+     "source_url": "https://longevityfrontier.co/treatments/nad-injections-cost#price-nad-elitephysiqmd",
+     "price_words": "$350.10 / refill",
+     "read_on": "2027-01-01"
     }
    ]
   },
@@ -1906,13 +1992,13 @@
   {
    "id": "glutathione",
    "medicine": "Glutathione",
-   "clinics_compared": 35,
+   "clinics_compared": 37,
    "month_usd_low": 45.42,
    "month_usd_high": 299,
    "read_from": "2026-12-26",
    "read_to": "2026-12-30",
    "guide_url": "https://longevityfrontier.co/treatments/glutathione-injections-cost",
-   "summary": "Glutathione injections cost about $100 a month at a typical US online clinic: the middle price of the 35 compared here, on the shortest plan each one sells. 14 clinics ask less a month on a longer plan. The prescription is part of every price. None of the price pages say whether blood tests are included, so ask before you pay.",
+   "summary": "Glutathione injections cost about $109 a month at a typical US online clinic: the middle price of the 37 compared here, on the shortest plan each one sells. 15 clinics ask less a month on a longer plan. The prescription is part of every price. None of the price pages say whether blood tests are included, so ask before you pay.",
    "cheapest": [
     {
      "for": "over a year",
@@ -2133,6 +2219,24 @@
      "source_url": "https://longevityfrontier.co/treatments/glutathione-injections-cost#price-glutathione-astra",
      "price_words": "glutathione starts at $75 /mo at Astra",
      "read_on": "2026-12-27"
+    },
+    {
+     "clinic": "Forever Health Rx",
+     "form": "Injection",
+     "first_year_usd": 948,
+     "month_usd_on_lowest_plan": 79,
+     "month_usd_on_shortest_plan": 149,
+     "starting_price": false,
+     "billing": "$79 a month on the 6-month plan",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$149 a month, month to month",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": "all 50 states",
+     "review_url": "https://longevityfrontier.co/labs/forever-health-rx-review",
+     "source_url": "https://longevityfrontier.co/treatments/glutathione-injections-cost#price-glutathione-forever-health-rx",
+     "price_words": "6 months $79/mo",
+     "read_on": "2026-12-30"
     },
     {
      "clinic": "Joi + Blokes",
@@ -2553,6 +2657,29 @@
      "read_on": "2026-12-29"
     },
     {
+     "clinic": "Vae Wellness",
+     "form": "Compounded injection",
+     "first_year_usd": 1824,
+     "month_usd_on_lowest_plan": 152,
+     "month_usd_on_shortest_plan": 152,
+     "starting_price": false,
+     "billing": "$152 a month",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$152 a month",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": {
+      "not_in": [
+       "AK",
+       "MS"
+      ]
+     },
+     "review_url": "https://longevityfrontier.co/labs/vae-wellness-review",
+     "source_url": "https://longevityfrontier.co/treatments/glutathione-injections-cost#price-glutathione-vae",
+     "price_words": "$152 /mo",
+     "read_on": "2026-12-30"
+    },
+    {
      "clinic": "Chia",
      "form": "Injection or nasal spray",
      "first_year_usd": 1908,
@@ -2641,13 +2768,13 @@
   {
    "id": "sermorelin",
    "medicine": "Sermorelin",
-   "clinics_compared": 59,
+   "clinics_compared": 63,
    "month_usd_low": 69,
-   "month_usd_high": 302.92,
+   "month_usd_high": 447.21,
    "read_from": "2026-12-19",
-   "read_to": "2026-12-30",
+   "read_to": "2027-01-01",
    "guide_url": "https://longevityfrontier.co/treatments/sermorelin-cost",
-   "summary": "Sermorelin injections cost about $169 a month at a typical US online clinic: the middle price of the 59 compared here, on the shortest plan each one sells. 25 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are an extra cost at 3 clinics. The other price pages do not say, so ask before you pay.",
+   "summary": "Sermorelin injections cost about $173 a month at a typical US online clinic: the middle price of the 63 compared here, on the shortest plan each one sells. 26 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are an extra cost at 3 clinics. The other price pages do not say, so ask before you pay.",
    "cheapest": [
     {
      "for": "over a year and in all 50 states",
@@ -3357,6 +3484,24 @@
      "read_on": "2026-12-29"
     },
     {
+     "clinic": "Forever Health Rx",
+     "form": "Injection",
+     "first_year_usd": 1908,
+     "month_usd_on_lowest_plan": 159,
+     "month_usd_on_shortest_plan": 229,
+     "starting_price": false,
+     "billing": "$159 a month on the 6-month plan",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$229 a month, month to month",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": "all 50 states",
+     "review_url": "https://longevityfrontier.co/labs/forever-health-rx-review",
+     "source_url": "https://longevityfrontier.co/treatments/sermorelin-cost#price-sermorelin-forever-health-rx",
+     "price_words": "6 months $159/mo",
+     "read_on": "2026-12-30"
+    },
+    {
      "clinic": "Fifty 410",
      "form": "Injection",
      "first_year_usd": 1916,
@@ -3556,6 +3701,29 @@
      "read_on": "2026-12-26"
     },
     {
+     "clinic": "Vae Wellness",
+     "form": "Compounded injection",
+     "first_year_usd": 2148,
+     "month_usd_on_lowest_plan": 179,
+     "month_usd_on_shortest_plan": 179,
+     "starting_price": false,
+     "billing": "$179 a month",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$179 a month",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": {
+      "not_in": [
+       "AK",
+       "MS"
+      ]
+     },
+     "review_url": "https://longevityfrontier.co/labs/vae-wellness-review",
+     "source_url": "https://longevityfrontier.co/treatments/sermorelin-cost#price-sermorelin-vae",
+     "price_words": "$179 /mo",
+     "read_on": "2026-12-30"
+    },
+    {
      "clinic": "Surfbound",
      "form": "Injection, 9 mg vial",
      "first_year_usd": 2268,
@@ -3662,6 +3830,24 @@
      "source_url": "https://longevityfrontier.co/treatments/sermorelin-cost#price-sermorelin-wellorithm",
      "price_words": "$150 first month",
      "read_on": "2026-12-26"
+    },
+    {
+     "clinic": "Bowery Clinic",
+     "form": "Injection (9 mg vial)",
+     "first_year_usd": 2388,
+     "month_usd_on_lowest_plan": 199,
+     "month_usd_on_shortest_plan": 199,
+     "starting_price": false,
+     "billing": "$199 a month",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$199 a month",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": "not stated",
+     "review_url": "https://longevityfrontier.co/labs/bowery-clinic-review",
+     "source_url": "https://longevityfrontier.co/treatments/sermorelin-cost#price-sermorelin-bowery",
+     "price_words": "$199 (Lasts approximately 4 weeks)",
+     "read_on": "2026-12-30"
     },
     {
      "clinic": "WeightCare",
@@ -3873,19 +4059,46 @@
      "source_url": "https://longevityfrontier.co/treatments/sermorelin-cost#price-sermorelin-pepti",
      "price_words": "$229 to $259 per 28-day fill",
      "read_on": "2026-12-26"
+    },
+    {
+     "clinic": "ElitePhysiq MD",
+     "form": "Compounded injection (4-week supply, 0.75 mg weekly)",
+     "first_year_usd": 5405.5,
+     "month_usd_on_lowest_plan": 447.21,
+     "month_usd_on_shortest_plan": 447.21,
+     "starting_price": false,
+     "billing": "$337.50 every 4 weeks",
+     "month_to_month_available": true,
+     "refill_interval_days": 28,
+     "payments_in_first_year": 13,
+     "cost_notes": "All 50 US states (LegitScript Certified). Live video physician visit and free overnight shipping included while membership is active ($39 activation with 1-month free trial, then $89/mo, cancel anytime), or $454 one-time ($375 + $49 exam + $30 shipping). Not charged for medication if not approved; compounded sermorelin is not FDA-approved.",
+     "shortest_plan_billing": "$337.50 every 4 weeks",
+     "one_time_fees": [
+      {
+       "label": "Membership activation (first month free)",
+       "usd": 39,
+       "times_a_year": 1
+      }
+     ],
+     "blood_tests": "not stated",
+     "states": "all 50 states",
+     "review_url": "https://longevityfrontier.co/labs/elitephysiqmd-review",
+     "source_url": "https://longevityfrontier.co/treatments/sermorelin-cost#price-sermorelin-elitephysiqmd",
+     "price_words": "$337.50 / refill",
+     "read_on": "2027-01-01"
     }
    ]
   },
   {
    "id": "enclomiphene",
    "medicine": "Enclomiphene",
-   "clinics_compared": 22,
+   "clinics_compared": 25,
    "month_usd_low": 76.33,
-   "month_usd_high": 206,
+   "month_usd_high": 377.68,
    "read_from": "2026-12-23",
-   "read_to": "2026-12-30",
+   "read_to": "2027-01-01",
    "guide_url": "https://longevityfrontier.co/treatments/enclomiphene-cost",
-   "summary": "Enclomiphene costs about $129 a month at a typical US online clinic: the middle price of the 22 compared here, on the shortest plan each one sells. 9 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are included at 5 clinics and an extra cost at 10 clinics. The other price pages do not say, so ask before you pay.",
+   "summary": "Enclomiphene costs about $130 a month at a typical US online clinic: the middle price of the 25 compared here, on the shortest plan each one sells. 9 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are included at 5 clinics and an extra cost at 11 clinics. The other price pages do not say, so ask before you pay.",
    "cheapest": [
     {
      "for": "over a year",
@@ -4476,19 +4689,84 @@
      "source_url": "https://longevityfrontier.co/treatments/enclomiphene-cost#price-enclomiphene-hone",
      "price_words": "From $42 /mo + membership",
      "read_on": "2026-12-23"
+    },
+    {
+     "clinic": "Bowery Clinic",
+     "form": "Capsules (8 mg to 50 mg)",
+     "first_year_usd": 2388,
+     "month_usd_on_lowest_plan": 199,
+     "month_usd_on_shortest_plan": 199,
+     "starting_price": false,
+     "billing": "$199 a month",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$199 a month",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": "not stated",
+     "review_url": "https://longevityfrontier.co/labs/bowery-clinic-review",
+     "source_url": "https://longevityfrontier.co/treatments/enclomiphene-cost#price-enclomiphene-bowery",
+     "price_words": "$199 (Lasts approximately 30 days)",
+     "read_on": "2026-12-30"
+    },
+    {
+     "clinic": "Vae Wellness",
+     "form": "Capsules (6.5, 12.5, or 25 mg)",
+     "first_year_usd": 2472,
+     "month_usd_on_lowest_plan": 206,
+     "month_usd_on_shortest_plan": 206,
+     "starting_price": false,
+     "billing": "$206 a month",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$206 a month",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": {
+      "not_in": [
+       "AK",
+       "MS"
+      ]
+     },
+     "review_url": "https://longevityfrontier.co/labs/vae-wellness-review",
+     "source_url": "https://longevityfrontier.co/treatments/enclomiphene-cost#price-enclomiphene-vae",
+     "price_words": "$206 /mo",
+     "read_on": "2026-12-30"
+    },
+    {
+     "clinic": "ElitePhysiq MD",
+     "form": "Compounded capsules",
+     "first_year_usd": 4571.2,
+     "month_usd_on_lowest_plan": 377.68,
+     "month_usd_on_shortest_plan": 377.68,
+     "starting_price": false,
+     "billing": "$296.10 a month plus a $89 monthly membership after the first month",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$296.10 a month plus a $89 monthly membership after the first month",
+     "one_time_fees": [
+      {
+       "label": "Membership activation (first month free)",
+       "usd": 39,
+       "times_a_year": 1
+      }
+     ],
+     "blood_tests": "extra",
+     "states": "all 50 states",
+     "review_url": "https://longevityfrontier.co/labs/elitephysiqmd-review",
+     "source_url": "https://longevityfrontier.co/treatments/enclomiphene-cost#price-enclomiphene-elitephysiqmd",
+     "price_words": "$296.10 / refill",
+     "read_on": "2027-01-01"
     }
    ]
   },
   {
    "id": "bpc-157",
    "medicine": "BPC-157",
-   "clinics_compared": 22,
+   "clinics_compared": 23,
    "month_usd_low": 99.5,
    "month_usd_high": 234.99,
    "read_from": "2026-12-26",
-   "read_to": "2026-12-29",
+   "read_to": "2026-12-30",
    "guide_url": "https://longevityfrontier.co/treatments/bpc-157-cost",
-   "summary": "BPC-157 costs about $155 for the first month at a typical US online clinic: the middle price of the 22 compared here. The prescription is part of every price. None of the price pages say whether blood tests are included, so ask before you pay.",
+   "summary": "BPC-157 costs about $152 for the first month at a typical US online clinic: the middle price of the 23 compared here. The prescription is part of every price. None of the price pages say whether blood tests are included, so ask before you pay.",
    "cheapest": [
     {
      "for": "for the first month",
@@ -4681,6 +4959,24 @@
      "source_url": "https://longevityfrontier.co/treatments/bpc-157-cost#price-bpc-157-system-labs",
      "price_words": "$145 / mo",
      "read_on": "2026-12-26"
+    },
+    {
+     "clinic": "Bowery Clinic",
+     "form": "Troche or vial (800 mcg)",
+     "first_year_usd": 1788,
+     "month_usd_on_lowest_plan": 149,
+     "month_usd_on_shortest_plan": 149,
+     "starting_price": false,
+     "billing": "$149 a month",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$149 a month",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": "not stated",
+     "review_url": "https://longevityfrontier.co/labs/bowery-clinic-review",
+     "source_url": "https://longevityfrontier.co/treatments/bpc-157-cost#price-bpc-157-bowery",
+     "price_words": "$149 (Lasts approximately 4 weeks)",
+     "read_on": "2026-12-30"
     },
     {
      "clinic": "Joi + Blokes",
@@ -4962,13 +5258,13 @@
   {
    "id": "methylene-blue",
    "medicine": "Methylene blue",
-   "clinics_compared": 10,
+   "clinics_compared": 12,
    "month_usd_low": 40.5,
    "month_usd_high": 239.67,
    "read_from": "2026-12-26",
-   "read_to": "2026-12-29",
+   "read_to": "2027-01-01",
    "guide_url": "https://longevityfrontier.co/treatments/methylene-blue-cost",
-   "summary": "Methylene blue costs about $94 a month at a typical US online clinic: the middle price of the 10 compared here, on the shortest plan each one sells. 5 clinics ask less a month on a longer plan. The prescription is part of every price. None of the price pages say whether blood tests are included, so ask before you pay.",
+   "summary": "Methylene blue costs about $119 a month at a typical US online clinic: the middle price of the 12 compared here, on the shortest plan each one sells. 5 clinics ask less a month on a longer plan. The prescription is part of every price. None of the price pages say whether blood tests are included, so ask before you pay.",
    "cheapest": [
     {
      "for": "over a year",
@@ -5193,19 +5489,61 @@
      "source_url": "https://longevityfrontier.co/treatments/methylene-blue-cost#price-methylene-blue-telezen",
      "price_words": "$166 / month",
      "read_on": "2026-12-26"
+    },
+    {
+     "clinic": "Bowery Clinic",
+     "form": "Capsule (5 mg)",
+     "first_year_usd": 2388,
+     "month_usd_on_lowest_plan": 199,
+     "month_usd_on_shortest_plan": 199,
+     "starting_price": false,
+     "billing": "$199 a month",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$199 a month",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": "not stated",
+     "review_url": "https://longevityfrontier.co/labs/bowery-clinic-review",
+     "source_url": "https://longevityfrontier.co/treatments/methylene-blue-cost#price-methylene-blue-bowery",
+     "price_words": "$199 (Lasts approximately 30 days)",
+     "read_on": "2026-12-30"
+    },
+    {
+     "clinic": "ElitePhysiq MD",
+     "form": "Compounded capsules (30-day supply)",
+     "first_year_usd": 2908,
+     "month_usd_on_lowest_plan": 239.08,
+     "month_usd_on_shortest_plan": 239.08,
+     "starting_price": false,
+     "billing": "$157.50 a month plus a $89 monthly membership after the first month",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$157.50 a month plus a $89 monthly membership after the first month",
+     "one_time_fees": [
+      {
+       "label": "Membership activation (first month free)",
+       "usd": 39,
+       "times_a_year": 1
+      }
+     ],
+     "blood_tests": "not stated",
+     "states": "all 50 states",
+     "review_url": "https://longevityfrontier.co/labs/elitephysiqmd-review",
+     "source_url": "https://longevityfrontier.co/treatments/methylene-blue-cost#price-methylene-blue-elitephysiqmd",
+     "price_words": "$157.50 / refill",
+     "read_on": "2027-01-01"
     }
    ]
   },
   {
    "id": "ldn",
    "medicine": "Low-dose naltrexone",
-   "clinics_compared": 14,
+   "clinics_compared": 15,
    "month_usd_low": 30,
-   "month_usd_high": 179,
+   "month_usd_high": 347.08,
    "read_from": "2026-12-26",
-   "read_to": "2026-12-29",
+   "read_to": "2027-01-01",
    "guide_url": "https://longevityfrontier.co/treatments/low-dose-naltrexone-ldn-cost",
-   "summary": "Low-dose naltrexone (LDN) costs about $73 a month at a typical US online clinic: the middle price of the 14 compared here, on the shortest plan each one sells. 7 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are included at 1 clinic and an extra cost at 2 clinics. The other price pages do not say, so ask before you pay.",
+   "summary": "Low-dose naltrexone (LDN) costs about $75 a month at a typical US online clinic: the middle price of the 15 compared here, on the shortest plan each one sells. 7 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are included at 1 clinic and an extra cost at 2 clinics. The other price pages do not say, so ask before you pay.",
    "cheapest": [
     {
      "for": "over a year, without a long plan and for the first month",
@@ -5220,6 +5558,13 @@
      "price": "From $905",
      "covers": "first year",
      "answer": "Hone Health includes the blood tests and asks from $905 for the first year ($45 plus a $25 membership a month, plus $65 in fees) for low-dose naltrexone (LDN)."
+    },
+    {
+     "for": "in all 50 states",
+     "clinic": "ElitePhysiq MD",
+     "price": "$4,204",
+     "covers": "first year",
+     "answer": "ElitePhysiq MD treats patients in every US state and asks $4,204 for the first year ($265.50 a month plus a $89 monthly membership after the first month, plus $39 in fees) for low-dose naltrexone (LDN), compounded capsules."
     }
    ],
    "clinics": [
@@ -5508,19 +5853,43 @@
      "source_url": "https://longevityfrontier.co/treatments/low-dose-naltrexone-ldn-cost#price-ldn-uvg",
      "price_words": "$399",
      "read_on": "2026-12-26"
+    },
+    {
+     "clinic": "ElitePhysiq MD",
+     "form": "Compounded capsules",
+     "first_year_usd": 4204,
+     "month_usd_on_lowest_plan": 347.08,
+     "month_usd_on_shortest_plan": 347.08,
+     "starting_price": false,
+     "billing": "$265.50 a month plus a $89 monthly membership after the first month",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$265.50 a month plus a $89 monthly membership after the first month",
+     "one_time_fees": [
+      {
+       "label": "Membership activation (first month free)",
+       "usd": 39,
+       "times_a_year": 1
+      }
+     ],
+     "blood_tests": "not stated",
+     "states": "all 50 states",
+     "review_url": "https://longevityfrontier.co/labs/elitephysiqmd-review",
+     "source_url": "https://longevityfrontier.co/treatments/low-dose-naltrexone-ldn-cost#price-ldn-elitephysiqmd",
+     "price_words": "$265.50 / refill",
+     "read_on": "2027-01-01"
     }
    ]
   },
   {
    "id": "testosterone",
    "medicine": "Testosterone",
-   "clinics_compared": 27,
+   "clinics_compared": 28,
    "month_usd_low": 73.75,
    "month_usd_high": 204,
    "read_from": "2026-12-23",
    "read_to": "2026-12-30",
    "guide_url": "https://longevityfrontier.co/treatments/online-trt-cost",
-   "summary": "Testosterone therapy (TRT) costs about $139 a month at a typical US online clinic: the middle price of the 27 compared here, on the shortest plan each one sells. 12 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are included at 10 clinics and an extra cost at 13 clinics. The other price pages do not say, so ask before you pay.",
+   "summary": "Testosterone therapy (TRT) costs about $139 a month at a typical US online clinic: the middle price of the 28 compared here, on the shortest plan each one sells. 12 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are included at 10 clinics and an extra cost at 13 clinics. The other price pages do not say, so ask before you pay.",
    "cheapest": [
     {
      "for": "over a year",
@@ -6269,6 +6638,29 @@
      "read_on": "2026-12-30"
     },
     {
+     "clinic": "Vae Wellness",
+     "form": "Injection (cypionate 200 mg/mL)",
+     "first_year_usd": 2148,
+     "month_usd_on_lowest_plan": 179,
+     "month_usd_on_shortest_plan": 179,
+     "starting_price": false,
+     "billing": "$179 a month",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$179 a month",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": {
+      "not_in": [
+       "AK",
+       "MS"
+      ]
+     },
+     "review_url": "https://longevityfrontier.co/labs/vae-wellness-review",
+     "source_url": "https://longevityfrontier.co/treatments/online-trt-cost#price-testosterone-vae",
+     "price_words": "$179 /mo",
+     "read_on": "2026-12-30"
+    },
+    {
      "clinic": "Reboost",
      "form": "Injection (cypionate)",
      "first_year_usd": 2148,
@@ -6332,13 +6724,13 @@
   {
    "id": "semaglutide",
    "medicine": "Semaglutide",
-   "clinics_compared": 64,
+   "clinics_compared": 69,
    "month_usd_low": 49,
    "month_usd_high": 399,
    "read_from": "2026-12-24",
-   "read_to": "2026-12-30",
+   "read_to": "2027-01-01",
    "guide_url": "https://longevityfrontier.co/treatments/semaglutide-cost",
-   "summary": "Semaglutide costs about $163 a month at a typical US online clinic: the middle price of the 64 compared here, on the shortest plan each one sells. 36 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are included at 4 clinics and an extra cost at 4 clinics. The other price pages do not say, so ask before you pay.",
+   "summary": "Semaglutide costs about $166 a month at a typical US online clinic: the middle price of the 69 compared here, on the shortest plan each one sells. 38 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are included at 5 clinics and an extra cost at 4 clinics. The other price pages do not say, so ask before you pay.",
    "cheapest": [
     {
      "for": "over a year",
@@ -6597,6 +6989,24 @@
      "source_url": "https://longevityfrontier.co/treatments/semaglutide-cost#price-semaglutide-collective",
      "price_words": "Compounded Semaglutide $59/mo.",
      "read_on": "2026-12-26"
+    },
+    {
+     "clinic": "Forever Health Rx",
+     "form": "Compounded injection",
+     "first_year_usd": 948,
+     "month_usd_on_lowest_plan": 79,
+     "month_usd_on_shortest_plan": 129,
+     "starting_price": false,
+     "billing": "$79 a month on the 6-month plan",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$129 a month, month to month",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": "all 50 states",
+     "review_url": "https://longevityfrontier.co/labs/forever-health-rx-review",
+     "source_url": "https://longevityfrontier.co/treatments/semaglutide-cost#price-semaglutide-forever-health-rx",
+     "price_words": "6 months $79/mo",
+     "read_on": "2026-12-30"
     },
     {
      "clinic": "PepScribe",
@@ -7379,6 +7789,24 @@
      "read_on": "2026-12-30"
     },
     {
+     "clinic": "Bowery Clinic",
+     "form": "Compounded injection (3-month vial)",
+     "first_year_usd": 1996,
+     "month_usd_on_lowest_plan": 166.33,
+     "month_usd_on_shortest_plan": 166.33,
+     "starting_price": false,
+     "billing": "$499 every 3 months",
+     "month_to_month_available": false,
+     "shortest_plan_billing": "$499 every 3 months",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": "not stated",
+     "review_url": "https://longevityfrontier.co/labs/bowery-clinic-review",
+     "source_url": "https://longevityfrontier.co/treatments/semaglutide-cost#price-semaglutide-bowery",
+     "price_words": "$499 (Lasts approximately 3 months)",
+     "read_on": "2026-12-30"
+    },
+    {
      "clinic": "HealthRX",
      "form": "Compounded injection",
      "first_year_usd": 2029,
@@ -7449,6 +7877,24 @@
      "source_url": "https://longevityfrontier.co/treatments/semaglutide-cost#price-semaglutide-found",
      "price_words": "$169 cash pay, on a prepaid 12 month plan",
      "read_on": "2026-12-26"
+    },
+    {
+     "clinic": "Tides Health",
+     "form": "Compounded injection",
+     "first_year_usd": 2197,
+     "month_usd_on_lowest_plan": 183.08,
+     "month_usd_on_shortest_plan": 215.58,
+     "starting_price": false,
+     "billing": "$2,197 up front for 12 months",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$199 every 4 weeks",
+     "one_time_fees": [],
+     "blood_tests": "included",
+     "states": "all 50 states",
+     "review_url": "https://longevityfrontier.co/labs/tides-health-review",
+     "source_url": "https://longevityfrontier.co/treatments/semaglutide-cost#price-semaglutide-tides-health",
+     "price_words": "$2,197",
+     "read_on": "2026-12-30"
     },
     {
      "clinic": "MEDVi",
@@ -7586,6 +8032,29 @@
      "read_on": "2026-12-30"
     },
     {
+     "clinic": "Vae Wellness",
+     "form": "Compounded injection",
+     "first_year_usd": 2388,
+     "month_usd_on_lowest_plan": 199,
+     "month_usd_on_shortest_plan": 199,
+     "starting_price": false,
+     "billing": "$199 a month",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$199 a month",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": {
+      "not_in": [
+       "AK",
+       "MS"
+      ]
+     },
+     "review_url": "https://longevityfrontier.co/labs/vae-wellness-review",
+     "source_url": "https://longevityfrontier.co/treatments/semaglutide-cost#price-semaglutide-vae",
+     "price_words": "$199 /mo",
+     "read_on": "2026-12-30"
+    },
+    {
      "clinic": "FullScopeMD",
      "form": "Weekly injection, compounded",
      "first_year_usd": 2470,
@@ -7686,6 +8155,33 @@
      "read_on": "2026-12-26"
     },
     {
+     "clinic": "ElitePhysiq MD",
+     "form": "Compounded injection (4-week supply, from 0.25 mg)",
+     "first_year_usd": 3580.3,
+     "month_usd_on_lowest_plan": 295.11,
+     "month_usd_on_shortest_plan": 295.11,
+     "starting_price": true,
+     "billing": "From $197.10 every 4 weeks",
+     "month_to_month_available": true,
+     "refill_interval_days": 28,
+     "payments_in_first_year": 13,
+     "cost_notes": "All 50 US states (LegitScript Certified). Live video physician visit and free overnight shipping included while membership is active ($39 activation with 1-month free trial, then $89/mo, cancel anytime), or $298 one-time ($219 + $49 exam + $30 shipping). Not charged for medication if not approved; compounded GLP-1s are not FDA-approved.",
+     "shortest_plan_billing": "From $197.10 every 4 weeks",
+     "one_time_fees": [
+      {
+       "label": "Membership activation (first month free)",
+       "usd": 39,
+       "times_a_year": 1
+      }
+     ],
+     "blood_tests": "not stated",
+     "states": "all 50 states",
+     "review_url": "https://longevityfrontier.co/labs/elitephysiqmd-review",
+     "source_url": "https://longevityfrontier.co/treatments/semaglutide-cost#price-semaglutide-elitephysiqmd",
+     "price_words": "$197.10 / refill",
+     "read_on": "2027-01-01"
+    },
+    {
      "clinic": "Lemonaid Health",
      "form": "Compounded injection",
      "first_year_usd": 3735,
@@ -7711,13 +8207,13 @@
   {
    "id": "tirzepatide",
    "medicine": "Tirzepatide",
-   "clinics_compared": 65,
+   "clinics_compared": 70,
    "month_usd_low": 85.58,
    "month_usd_high": 486.5,
    "read_from": "2026-12-24",
-   "read_to": "2026-12-30",
+   "read_to": "2027-01-01",
    "guide_url": "https://longevityfrontier.co/treatments/tirzepatide-cost",
-   "summary": "Tirzepatide costs about $217 a month at a typical US online clinic: the middle price of the 65 compared here, on the shortest plan each one sells. 36 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are included at 4 clinics and an extra cost at 5 clinics. The other price pages do not say, so ask before you pay.",
+   "summary": "Tirzepatide costs about $219 a month at a typical US online clinic: the middle price of the 70 compared here, on the shortest plan each one sells. 38 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are included at 5 clinics and an extra cost at 5 clinics. The other price pages do not say, so ask before you pay.",
    "cheapest": [
     {
      "for": "over a year and without a long plan",
@@ -8018,6 +8514,24 @@
      "source_url": "https://longevityfrontier.co/treatments/tirzepatide-cost#price-tirzepatide-arbor",
      "price_words": "or $1,428 for 12 months ( $119/mo )",
      "read_on": "2026-12-26"
+    },
+    {
+     "clinic": "Forever Health Rx",
+     "form": "Compounded injection",
+     "first_year_usd": 1428,
+     "month_usd_on_lowest_plan": 119,
+     "month_usd_on_shortest_plan": 169,
+     "starting_price": false,
+     "billing": "$119 a month on the 6-month plan",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$169 a month, month to month",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": "all 50 states",
+     "review_url": "https://longevityfrontier.co/labs/forever-health-rx-review",
+     "source_url": "https://longevityfrontier.co/treatments/tirzepatide-cost#price-tirzepatide-forever-health-rx",
+     "price_words": "6 months $119/mo",
+     "read_on": "2026-12-30"
     },
     {
      "clinic": "SnagRX",
@@ -8759,6 +9273,42 @@
      "read_on": "2026-12-27"
     },
     {
+     "clinic": "Tides Health",
+     "form": "Compounded injection",
+     "first_year_usd": 2704,
+     "month_usd_on_lowest_plan": 225.33,
+     "month_usd_on_shortest_plan": 313.08,
+     "starting_price": false,
+     "billing": "$2,704 up front for 12 months",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$289 every 4 weeks",
+     "one_time_fees": [],
+     "blood_tests": "included",
+     "states": "all 50 states",
+     "review_url": "https://longevityfrontier.co/labs/tides-health-review",
+     "source_url": "https://longevityfrontier.co/treatments/tirzepatide-cost#price-tirzepatide-tides-health",
+     "price_words": "$2,704",
+     "read_on": "2026-12-30"
+    },
+    {
+     "clinic": "Bowery Clinic",
+     "form": "Compounded injection (3-month vial)",
+     "first_year_usd": 2796,
+     "month_usd_on_lowest_plan": 233,
+     "month_usd_on_shortest_plan": 233,
+     "starting_price": false,
+     "billing": "$699 every 3 months",
+     "month_to_month_available": false,
+     "shortest_plan_billing": "$699 every 3 months",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": "not stated",
+     "review_url": "https://longevityfrontier.co/labs/bowery-clinic-review",
+     "source_url": "https://longevityfrontier.co/treatments/tirzepatide-cost#price-tirzepatide-bowery",
+     "price_words": "$699 (Lasts approximately 3 months)",
+     "read_on": "2026-12-30"
+    },
+    {
      "clinic": "Found",
      "form": "Compounded injection",
      "first_year_usd": 2847,
@@ -8933,6 +9483,29 @@
      "read_on": "2026-12-26"
     },
     {
+     "clinic": "Vae Wellness",
+     "form": "Compounded injection",
+     "first_year_usd": 3218,
+     "month_usd_on_lowest_plan": 268.17,
+     "month_usd_on_shortest_plan": 268.17,
+     "starting_price": false,
+     "billing": "$149 the first month, then $279 a month",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$149 the first month, then $279 a month",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": {
+      "not_in": [
+       "AK",
+       "MS"
+      ]
+     },
+     "review_url": "https://longevityfrontier.co/labs/vae-wellness-review",
+     "source_url": "https://longevityfrontier.co/treatments/tirzepatide-cost#price-tirzepatide-vae",
+     "price_words": "$149 /first month",
+     "read_on": "2026-12-30"
+    },
+    {
      "clinic": "Kora MD",
      "form": "Compounded injection",
      "first_year_usd": 3228,
@@ -9062,6 +9635,33 @@
      "source_url": "https://longevityfrontier.co/treatments/tirzepatide-cost#price-tirzepatide-rnk",
      "price_words": "Lose weight with Tirzepatide From $297/mo",
      "read_on": "2026-12-26"
+    },
+    {
+     "clinic": "ElitePhysiq MD",
+     "form": "Compounded injection (4-week supply, from 2.5 mg)",
+     "first_year_usd": 3697.3,
+     "month_usd_on_lowest_plan": 304.86,
+     "month_usd_on_shortest_plan": 304.86,
+     "starting_price": true,
+     "billing": "From $206.10 every 4 weeks",
+     "month_to_month_available": true,
+     "refill_interval_days": 28,
+     "payments_in_first_year": 13,
+     "cost_notes": "All 50 US states (LegitScript Certified). Live video physician visit and free overnight shipping included while membership is active ($39 activation with 1-month free trial, then $89/mo, cancel anytime), or $308 one-time ($229 + $49 exam + $30 shipping). Not charged for medication if not approved; compounded GLP-1s are not FDA-approved.",
+     "shortest_plan_billing": "From $206.10 every 4 weeks",
+     "one_time_fees": [
+      {
+       "label": "Membership activation (first month free)",
+       "usd": 39,
+       "times_a_year": 1
+      }
+     ],
+     "blood_tests": "not stated",
+     "states": "all 50 states",
+     "review_url": "https://longevityfrontier.co/labs/elitephysiqmd-review",
+     "source_url": "https://longevityfrontier.co/treatments/tirzepatide-cost#price-tirzepatide-elitephysiqmd",
+     "price_words": "$206.10 / refill",
+     "read_on": "2027-01-01"
     },
     {
      "clinic": "Remedy Meds",
@@ -10602,6 +11202,45 @@
      "review_url": "https://longevityfrontier.co/labs/nadmedics-review",
      "source_url": "https://longevityfrontier.co/treatments/nad-injections-cost#price-nad-nadmedics",
      "price_words": "3 months $499",
+     "read_on": "2026-12-30"
+    }
+   },
+   {
+    "clinic": "Forever Health Rx",
+    "spray": {
+     "clinic": "Forever Health Rx",
+     "form": "Nasal spray",
+     "first_year_usd": 2868,
+     "month_usd_on_lowest_plan": 239,
+     "month_usd_on_shortest_plan": 239,
+     "starting_price": false,
+     "billing": "$239 a month",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$239 a month",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": "all 50 states",
+     "review_url": "https://longevityfrontier.co/labs/forever-health-rx-review",
+     "source_url": "https://longevityfrontier.co/treatments/nad-injections-cost#price-nad-forever-health-rx-nasal",
+     "price_words": "Monthly $239/mo",
+     "read_on": "2026-12-30"
+    },
+    "injection": {
+     "clinic": "Forever Health Rx",
+     "form": "Injection",
+     "first_year_usd": 1788,
+     "month_usd_on_lowest_plan": 149,
+     "month_usd_on_shortest_plan": 199,
+     "starting_price": false,
+     "billing": "$149 a month on the 6-month plan",
+     "month_to_month_available": true,
+     "shortest_plan_billing": "$199 a month, month to month",
+     "one_time_fees": [],
+     "blood_tests": "not stated",
+     "states": "all 50 states",
+     "review_url": "https://longevityfrontier.co/labs/forever-health-rx-review",
+     "source_url": "https://longevityfrontier.co/treatments/nad-injections-cost#price-nad-forever-health-rx",
+     "price_words": "6 months $149/mo",
      "read_on": "2026-12-30"
     }
    }

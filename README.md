@@ -1,16 +1,16 @@
 # What US online clinics charge per month: rapamycin, NAD+, sermorelin, low-dose naltrexone, metformin and more
 
-Prices of 14 longevity, hormone and weight-loss medicines at 124 US online clinics, each read on the clinic's own page between December 19, 2026 and December 30, 2026. The lowest of the clinics compared:
+Prices of 14 longevity, hormone and weight-loss medicines at 129 US online clinics, each read on the clinic's own page between December 19, 2026 and January 1, 2027. The lowest of the clinics compared:
 
 - **Rapamycin:** from $588 for the first year at PepScribe, the lowest of 9
-- **NAD+:** from $828 for the first year at Science & Co, the lowest of 68
-- **Sermorelin:** from $828 for the first year at Science & Co, the lowest of 59
-- **Low-dose naltrexone:** $360 for the first year at AgelessRx, the lowest of 14
+- **NAD+:** from $828 for the first year at Science & Co, the lowest of 72
+- **Sermorelin:** from $828 for the first year at Science & Co, the lowest of 63
+- **Low-dose naltrexone:** $360 for the first year at AgelessRx, the lowest of 15
 - **Metformin:** $295 for the first year at Strut Health, the lowest of 12
-- **Glutathione:** $545 for the first year at CLYR Health, the lowest of 35
-- **Methylene blue:** $486 for the first year at AgelessRx, the lowest of 10
-- **Enclomiphene:** from $948 for the first year at Matrix Reformed, the lowest of 22
-- **BPC-157:** from $99.50 for the first month at CoreAge Rx, the lowest of 22
+- **Glutathione:** $545 for the first year at CLYR Health, the lowest of 37
+- **Methylene blue:** $486 for the first year at AgelessRx, the lowest of 12
+- **Enclomiphene:** from $948 for the first year at Matrix Reformed, the lowest of 25
+- **BPC-157:** from $99.50 for the first month at CoreAge Rx, the lowest of 23
 
 A first year counts the lowest plan a clinic sells plus its required one-time fees. Compounded medicines are not FDA-approved, and a licensed provider decides whether one is right for you.
 
@@ -34,7 +34,7 @@ Rapamycin costs about $99 a month at a typical US online clinic: the middle pric
 
 ## NAD+ cost per month
 
-NAD+ injections cost about $166 a month at a typical US online clinic: the middle price of the 68 compared here, on the shortest plan each one sells. 32 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are an extra cost at 3 clinics. The other price pages do not say, so ask before you pay.
+NAD+ injections cost about $169 a month at a typical US online clinic: the middle price of the 72 compared here, on the shortest plan each one sells. 33 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are an extra cost at 3 clinics. The other price pages do not say, so ask before you pay.
 
 - **Cheapest over a year and in all 50 states:** NAD+ injections cost least over a year at Science & Co, injection: from $828 for the first year ($69 a month). It treats patients in every US state.
 - **Cheapest without a long plan:** Paid month by month, NAD+ injections cost least at altRx, injection: from $89 a month, about $1,068 over a year.
@@ -49,11 +49,11 @@ NAD+ injections cost about $166 a month at a typical US online clinic: the middl
 | altRx | from $1,068 | From $89 a month | not stated | all 50 states |
 | VitaStack Health | from $1,068 | From $89 a month | not stated | all 50 states |
 
-[All 68 clinics, with each price page's own words](https://longevityfrontier.co/treatments/nad-injections-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices)
+[All 72 clinics, with each price page's own words](https://longevityfrontier.co/treatments/nad-injections-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices)
 
 ## Sermorelin cost per month
 
-Sermorelin injections cost about $169 a month at a typical US online clinic: the middle price of the 59 compared here, on the shortest plan each one sells. 25 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are an extra cost at 3 clinics. The other price pages do not say, so ask before you pay.
+Sermorelin injections cost about $173 a month at a typical US online clinic: the middle price of the 63 compared here, on the shortest plan each one sells. 26 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are an extra cost at 3 clinics. The other price pages do not say, so ask before you pay.
 
 - **Cheapest over a year and in all 50 states:** Sermorelin injections cost least over a year at Science & Co, injection: from $828 for the first year ($69 a month). It treats patients in every US state.
 - **Cheapest without a long plan:** Paid month by month, sermorelin injections cost least at altRx, injection: $89 a month, about $1,068 over a year.
@@ -69,14 +69,15 @@ Sermorelin injections cost about $169 a month at a typical US online clinic: the
 | TrimRx | $1,068 | $1,068 up front for 12 months | not stated | all 50 states |
 | BeMediq | $1,074 | $237 the first 3 months, then $279 every 3 months | not stated | not stated |
 
-[All 59 clinics, with each price page's own words](https://longevityfrontier.co/treatments/sermorelin-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices)
+[All 63 clinics, with each price page's own words](https://longevityfrontier.co/treatments/sermorelin-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices)
 
 ## Low-dose naltrexone cost per month
 
-Low-dose naltrexone (LDN) costs about $73 a month at a typical US online clinic: the middle price of the 14 compared here, on the shortest plan each one sells. 7 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are included at 1 clinic and an extra cost at 2 clinics. The other price pages do not say, so ask before you pay.
+Low-dose naltrexone (LDN) costs about $75 a month at a typical US online clinic: the middle price of the 15 compared here, on the shortest plan each one sells. 7 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are included at 1 clinic and an extra cost at 2 clinics. The other price pages do not say, so ask before you pay.
 
 - **Cheapest over a year, without a long plan and for the first month:** Low-dose naltrexone (LDN) costs least over a year at AgelessRx, capsules, 0.5 mg up to 4.5 mg: $360 for the first year ($30 a month on the 6-month plan). Paid month by month it is $45 a month, also the lowest. No clinic asks less for a first month.
 - **Cheapest with blood tests included:** Hone Health includes the blood tests and asks from $905 for the first year ($45 plus a $25 membership a month, plus $65 in fees) for low-dose naltrexone (LDN).
+- **Cheapest in all 50 states:** ElitePhysiq MD treats patients in every US state and asks $4,204 for the first year ($265.50 a month plus a $89 monthly membership after the first month, plus $39 in fees) for low-dose naltrexone (LDN), compounded capsules.
 
 | Clinic | First year | How it is billed | Blood tests | States |
 | --- | --- | --- | --- | --- |
@@ -86,7 +87,7 @@ Low-dose naltrexone (LDN) costs about $73 a month at a typical US online clinic:
 | Chia | $708 | $59 a month on the longest plan | not stated | not stated |
 | PepScribe | from $708 | From $59 a month | not stated | not stated |
 
-[All 14 clinics, with each price page's own words](https://longevityfrontier.co/treatments/low-dose-naltrexone-ldn-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices)
+[All 15 clinics, with each price page's own words](https://longevityfrontier.co/treatments/low-dose-naltrexone-ldn-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices)
 
 ## Metformin cost per month
 
@@ -108,7 +109,7 @@ Metformin costs about $48 a month at a typical US online clinic: the middle pric
 
 ## Glutathione cost per month
 
-Glutathione injections cost about $100 a month at a typical US online clinic: the middle price of the 35 compared here, on the shortest plan each one sells. 14 clinics ask less a month on a longer plan. The prescription is part of every price. None of the price pages say whether blood tests are included, so ask before you pay.
+Glutathione injections cost about $109 a month at a typical US online clinic: the middle price of the 37 compared here, on the shortest plan each one sells. 15 clinics ask less a month on a longer plan. The prescription is part of every price. None of the price pages say whether blood tests are included, so ask before you pay.
 
 - **Cheapest over a year:** Glutathione injections cost least over a year at CLYR Health, injection, 90-day vial: $545 for the first year ($109 every 90 days).
 - **Cheapest without a long plan and in all 50 states:** Paid month by month, glutathione injections cost least at Goprolean, injection: $57.32 a month, about $688 over a year. It treats patients in every US state.
@@ -124,11 +125,11 @@ Glutathione injections cost about $100 a month at a typical US online clinic: th
 | Goprolean | $687.84 | $57.32 a month | not stated | all 50 states |
 | PlexusDx | $828 | $828 up front for 12 months | not stated | all 50 states |
 
-[All 35 clinics, with each price page's own words](https://longevityfrontier.co/treatments/glutathione-injections-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices)
+[All 37 clinics, with each price page's own words](https://longevityfrontier.co/treatments/glutathione-injections-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices)
 
 ## Methylene blue cost per month
 
-Methylene blue costs about $94 a month at a typical US online clinic: the middle price of the 10 compared here, on the shortest plan each one sells. 5 clinics ask less a month on a longer plan. The prescription is part of every price. None of the price pages say whether blood tests are included, so ask before you pay.
+Methylene blue costs about $119 a month at a typical US online clinic: the middle price of the 12 compared here, on the shortest plan each one sells. 5 clinics ask less a month on a longer plan. The prescription is part of every price. None of the price pages say whether blood tests are included, so ask before you pay.
 
 - **Cheapest over a year:** Methylene blue costs least over a year at AgelessRx, capsules: $486 for the first year ($99 the first 3 months, then $129 every 3 months).
 - **Cheapest without a long plan and for the first month:** Paid month by month, methylene blue costs least at EverPrime, daily capsule: $69 a month, about $828 over a year. No clinic asks less for a first month. It does not treat patients in Alabama, Arkansas, Georgia, Hawaii, Louisiana, Mississippi, Missouri, South Carolina, Tennessee or West Virginia.
@@ -142,11 +143,11 @@ Methylene blue costs about $94 a month at a typical US online clinic: the middle
 | Invigor Medical | $900 | $225 every 3 months | not stated | not stated |
 | PepScribe | from $1,068 | From $89 a month | not stated | not stated |
 
-[All 10 clinics, with each price page's own words](https://longevityfrontier.co/treatments/methylene-blue-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices)
+[All 12 clinics, with each price page's own words](https://longevityfrontier.co/treatments/methylene-blue-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices)
 
 ## Enclomiphene cost per month
 
-Enclomiphene costs about $129 a month at a typical US online clinic: the middle price of the 22 compared here, on the shortest plan each one sells. 9 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are included at 5 clinics and an extra cost at 10 clinics. The other price pages do not say, so ask before you pay.
+Enclomiphene costs about $130 a month at a typical US online clinic: the middle price of the 25 compared here, on the shortest plan each one sells. 9 clinics ask less a month on a longer plan. The prescription is part of every price. Blood tests are included at 5 clinics and an extra cost at 11 clinics. The other price pages do not say, so ask before you pay.
 
 - **Cheapest over a year:** Enclomiphene costs least over a year at Matrix Reformed, capsule, 25 mg: from $948 for the first year ($79 a month on the 12-month plan).
 - **Cheapest without a long plan:** Paid month by month, enclomiphene costs least at Bodybuilding Health+, capsule, 12.5 mg: $79 a month, plus $100 in fees, about $1,048 over a year.
@@ -161,11 +162,11 @@ Enclomiphene costs about $129 a month at a typical US online clinic: the middle 
 | Bodybuilding Health+ | $1,016 | $229 every 3 months | extra | not stated |
 | T·TIME | $1,035 | $207 every 85 days | extra | not stated |
 
-[All 22 clinics, with each price page's own words](https://longevityfrontier.co/treatments/enclomiphene-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices)
+[All 25 clinics, with each price page's own words](https://longevityfrontier.co/treatments/enclomiphene-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices)
 
 ## BPC-157 cost per month
 
-BPC-157 costs about $155 for the first month at a typical US online clinic: the middle price of the 22 compared here. The prescription is part of every price. None of the price pages say whether blood tests are included, so ask before you pay.
+BPC-157 costs about $152 for the first month at a typical US online clinic: the middle price of the 23 compared here. The prescription is part of every price. None of the price pages say whether blood tests are included, so ask before you pay.
 
 - **Cheapest for the first month:** BPC-157 costs least at CoreAge Rx, injection, 5 mL vial: from $99.50 for the first month.
 - **Cheapest in all 50 states:** System Labs treats patients in every US state and asks $145 for the first month of BPC-157, injection.
@@ -178,15 +179,15 @@ BPC-157 costs about $155 for the first month at a typical US online clinic: the 
 | Argo | $125 | $125 a month, or $97 a month on the 12-month plan | not stated | not stated |
 | Biotech Lifestyle | from $129 | From $129 a month | not stated | not in AL, MS |
 
-[All 22 clinics, with each price page's own words](https://longevityfrontier.co/treatments/bpc-157-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices)
+[All 23 clinics, with each price page's own words](https://longevityfrontier.co/treatments/bpc-157-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices)
 
 ## Testosterone, semaglutide and tirzepatide
 
-They are in the same data: [testosterone](https://longevityfrontier.co/treatments/online-trt-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices) (27 clinics), [semaglutide](https://longevityfrontier.co/treatments/semaglutide-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices) (64 clinics), [tirzepatide](https://longevityfrontier.co/treatments/tirzepatide-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices) (65 clinics), [microdose tirzepatide](https://longevityfrontier.co/treatments/microdose-tirzepatide-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices) (19 clinics), [microdose semaglutide](https://longevityfrontier.co/treatments/microdose-semaglutide-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices) (17 clinics).
+They are in the same data: [testosterone](https://longevityfrontier.co/treatments/online-trt-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices) (28 clinics), [semaglutide](https://longevityfrontier.co/treatments/semaglutide-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices) (69 clinics), [tirzepatide](https://longevityfrontier.co/treatments/tirzepatide-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices) (70 clinics), [microdose tirzepatide](https://longevityfrontier.co/treatments/microdose-tirzepatide-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices) (19 clinics), [microdose semaglutide](https://longevityfrontier.co/treatments/microdose-semaglutide-cost?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices) (17 clinics).
 
 ## What each clinic charges
 
-The lowest first year at each of the 124 clinics, for every medicine of these 14 it sells. A clinic's name leads to our review of it where there is one.
+The lowest first year at each of the 129 clinics, for every medicine of these 14 it sells. A clinic's name leads to our review of it where there is one.
 
 - **Aayu Well:** semaglutide $2,375, tirzepatide $3,375
 - **[AgelessRx](https://longevityfrontier.co/labs/agelessrx-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** rapamycin from $780, NAD+ $1,718, sermorelin $1,738, methylene blue $486, low-dose naltrexone $360, microdose tirzepatide $1,858, microdose semaglutide $1,668
@@ -208,6 +209,7 @@ The lowest first year at each of the 124 clinics, for every medicine of these 14
 - **[Biotech Lifestyle](https://longevityfrontier.co/labs/biotech-lifestyle-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** NAD+ from $1,157, glutathione from $3,588, BPC-157 from $129 for the first month, semaglutide $1,200, tirzepatide $1,507
 - **BloomMD:** microdose tirzepatide $1,996, microdose semaglutide $1,396
 - **[Bodybuilding Health+](https://longevityfrontier.co/labs/bodybuilding-health-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** NAD+ from $1,548, sermorelin from $1,548, enclomiphene $1,016, testosterone $1,499.96, semaglutide $1,289.04, tirzepatide $1,539
+- **[Bowery Clinic](https://longevityfrontier.co/labs/bowery-clinic-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** NAD+ $2,388, sermorelin $2,388, enclomiphene $2,388, BPC-157 $149 for the first month, methylene blue $2,388, semaglutide $1,996, tirzepatide $2,796
 - **[Brello Health](https://longevityfrontier.co/labs/brello-health-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** NAD+ $1,485, glutathione $1,195, sermorelin $1,745, semaglutide $1,995, tirzepatide $2,495
 - **[Chia](https://longevityfrontier.co/labs/chia-health-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** NAD+ $1,638, glutathione $1,908, sermorelin $2,520, BPC-157 $151.80 for the first month, low-dose naltrexone $708, semaglutide $3,237, tirzepatide $3,237
 - **Cielo:** semaglutide from $828, tirzepatide from $1,188
@@ -221,12 +223,14 @@ The lowest first year at each of the 124 clinics, for every medicine of these 14
 - **[Effecty](https://longevityfrontier.co/labs/effecty-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** NAD+ $1,920, glutathione $1,068, sermorelin $1,788, semaglutide $1,560, tirzepatide $2,280
 - **Elara Health:** semaglutide $2,327, tirzepatide $3,497
 - **[Elevated Health](https://longevityfrontier.co/labs/elevated-health-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** testosterone $2,028, semaglutide $3,452, tirzepatide $3,540
+- **[ElitePhysiq MD](https://longevityfrontier.co/labs/elitephysiqmd-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** NAD+ $5,569.30, sermorelin $5,405.50, enclomiphene $4,571.20, methylene blue $2,908, low-dose naltrexone $4,204, semaglutide from $3,580.30, tirzepatide from $3,697.30
 - **[Embody](https://longevityfrontier.co/labs/embody-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** NAD+ $1,138, glutathione $1,138, sermorelin $1,138, semaglutide $588, tirzepatide $1,188
 - **Enhanced:** NAD+ $1,548
 - **Eternum:** BPC-157 $199 for the first month
 - **[EverPrime](https://longevityfrontier.co/labs/everprime-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** NAD+ $1,932, metformin $708, glutathione $1,380, sermorelin $1,932, BPC-157 $209 for the first month, methylene blue $768, low-dose naltrexone $588, semaglutide $1,968, tirzepatide $2,616, microdose tirzepatide $2,016
 - **[Fifty 410](https://longevityfrontier.co/labs/fifty-410-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** NAD+ $1,080, glutathione $1,396, sermorelin $1,916, methylene blue $1,196, semaglutide $898, tirzepatide $1,298
 - **FlatRx:** semaglutide $1,068, tirzepatide $1,308
+- **[Forever Health Rx](https://longevityfrontier.co/labs/forever-health-rx-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** NAD+ $1,788, glutathione $948, sermorelin $1,908, semaglutide $948, tirzepatide $1,428
 - **FormBlends:** rapamycin $1,459
 - **[Found](https://longevityfrontier.co/labs/found-health-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** NAD+ $1,937, sermorelin $2,327, semaglutide $2,197, tirzepatide $2,847, microdose tirzepatide $2,847, microdose semaglutide $2,197
 - **Framework:** BPC-157 $115 for the first month
@@ -298,10 +302,12 @@ The lowest first year at each of the 124 clinics, for every medicine of these 14
 - **[T·TIME](https://longevityfrontier.co/labs/t-time-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** enclomiphene $1,035, semaglutide $1,485, tirzepatide $2,235
 - **[TelePep](https://longevityfrontier.co/labs/telepep-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** NAD+ $2,028, glutathione $1,212, sermorelin $1,824, semaglutide $1,428, tirzepatide $2,568
 - **[Telezen MD](https://longevityfrontier.co/labs/telezen-md-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** NAD+ $1,598, glutathione $998, sermorelin $1,992, BPC-157 from $166 for the first month, methylene blue $1,992, semaglutide from $1,068, tirzepatide from $1,908, microdose tirzepatide $1,792, microdose semaglutide $992
+- **[Tides Health](https://longevityfrontier.co/labs/tides-health-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** semaglutide $2,197, tirzepatide $2,704
 - **[TrimRx](https://longevityfrontier.co/labs/trimrx-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** NAD+ $1,068, sermorelin $1,068, semaglutide $1,068, tirzepatide $1,764
 - **[TRT Kingdom](https://longevityfrontier.co/labs/trt-kingdom-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** NAD+ $987.50, glutathione $987.50, enclomiphene $1,335.50, BPC-157 $229 for the first month, testosterone $1,296
 - **[TRT Nation](https://longevityfrontier.co/labs/trt-nation-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** NAD+ $1,500, glutathione $1,000, sermorelin $2,399.88, enclomiphene $1,328.88, testosterone $1,378.90, tirzepatide $2,628
 - **UVG Health:** low-dose naltrexone $1,596
+- **[Vae Wellness](https://longevityfrontier.co/labs/vae-wellness-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** NAD+ $2,268, glutathione $1,824, sermorelin $2,148, enclomiphene $2,472, testosterone $2,148, semaglutide $2,388, tirzepatide $3,218
 - **Vaylen Health:** semaglutide from $828, tirzepatide from $1,188
 - **[Vital Step](https://longevityfrontier.co/labs/vital-step-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** BPC-157 from $129 for the first month
 - **[VitaStack Health](https://longevityfrontier.co/labs/vitastack-health-review?utm_source=github&utm_medium=readme&utm_campaign=clinic_prices):** NAD+ from $1,068
