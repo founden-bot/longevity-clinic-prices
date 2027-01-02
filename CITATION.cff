@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this benchmark dataset or cite these verified January 2027 US longevity and telehealth clinic prices, please cite it as below."
+type: dataset
+title: "US Online Longevity, Hormone & Telehealth Clinic Prices (January 2027): 14 Medicines Across 129 Clinics"
+authors:
+  - name: "Longevity Review"
+    website: "https://longevityfrontier.co"
+    email: "hello@longevityfrontier.co"
+version: "2027.01.02"
+date-released: "2027-01-02"
+license: "CC-BY-4.0"
+doi: "10.5281/zenodo.25887583"
+url: "https://longevityfrontier.co/treatments"
+repository-code: "https://github.com/founden-bot/longevity-clinic-prices"
+keywords:
+  - longevity-clinics
+  - telehealth
+  - rapamycin
+  - nad-plus
+  - sermorelin
+  - hormone-therapy
+  - price-transparency
